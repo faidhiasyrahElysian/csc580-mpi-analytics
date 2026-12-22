@@ -1,0 +1,6 @@
+# One IPv4 address per line. Member 1 (master) MUST be first.
+# Get each address with: ipconfig
+# Example (remove the # and use the real address):
+# 192.168.x.x   Member 1 (Master)
+# 192.168.x.x   Member 2 (Worker)
+# 192.168.x.x   Member 3 (Worker)
