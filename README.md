@@ -36,9 +36,3 @@ program,N,nodes,run,task,time_ms,comm_ms,compute_ms
    `powershell -ExecutionPolicy Bypass -File scripts\run_benchmarks.ps1`
 
 `local_*.csv` files come from one laptop and must not be reported as cluster results.
-
-## AI use disclosure
-
-`build.bat`, `scripts/run_benchmarks.ps1` and this README were generated with Claude (Anthropic).
-Member 2 wrote the C++ programs in `src/` with AI assistance for part of the code.
-Update this section if AI is used for anything else.
